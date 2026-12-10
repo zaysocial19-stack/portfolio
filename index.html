@@ -287,25 +287,26 @@
       <div class="projects-grid">
         <!-- Copy this project card when you add more projects. -->
         <article class="project-card">
-          <div class="project-image-container">
-            <img src="images/project-placeholder.svg" alt="Project preview" class="project-image" loading="lazy">
-          </div>
+          <a href="/salon-project" class="project-image-container" aria-label="Open Salon Management System Live Demo">
+            <img src="images/salon-preview.png" alt="Salon Management System Dashboard Preview" class="project-image" loading="lazy">
+          </a>
           <div class="project-content">
             <div class="project-top">
               <span class="folder">⌘</span>
               <div class="project-links">
-                <a href="#" aria-label="Project GitHub">GitHub ↗</a>
-                <a href="#" aria-label="Live project">Live ↗</a>
+                <span style="opacity: 0.7; font-size: 0.85em;">Private Repo</span>
+                <a href="/salon-project" aria-label="Live Demo">Live Demo ↗</a>
               </div>
             </div>
-            <h3>Project Name</h3>
-            <p data-i18n="projects.comming_soon">
-              Project coming soon.
+            <h3>Salon Management System (Offline-First POS &amp; ERP)</h3>
+            <p>
+              Offline-first desktop web app built for a real beauty salon in Myanmar. Features POS billing &amp; 80mm thermal receipts, RBAC with immutable audit logs, daily cash vs. mobile wallet reconciliation, inventory tracking, AES-256-GCM encrypted backups, and EN/MM bilingual support.
             </p>
             <ul class="project-tech">
-              <li>Java</li>
-              <li>SQL</li>
-              <li>YOUR TECH</li>
+              <li>Java 21</li>
+              <li>Spring Boot</li>
+              <li>PostgreSQL</li>
+              <li>React &amp; TypeScript</li>
             </ul>
           </div>
         </article>

@@ -1,0 +1,12 @@
+{
+  "rewrites": [
+    {
+      "source": "/salon-project/:path*",
+      "destination": "https://salon-management-system-taupe-eight.vercel.app/:path*"
+    },
+    {
+      "source": "/salon-project",
+      "destination": "https://salon-management-system-taupe-eight.vercel.app/"
+    }
+  ]
+}
