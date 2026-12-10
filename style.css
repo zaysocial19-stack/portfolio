@@ -879,17 +879,21 @@ html.dark .project-card--featured:hover .project-image {
 
 .project-links {
   display: flex;
+  align-items: center;
+  flex-wrap: wrap;
   gap: 12px;
 }
 
 .project-links a {
-  color: var(--muted);
-  font-size: 0.82rem;
+  color: var(--accent);
+  font-size: 0.84rem;
   font-weight: 700;
+  transition: opacity var(--transition), transform var(--transition);
 }
 
 .project-links a:hover {
-  color: var(--accent);
+  opacity: 0.8;
+  transform: translateY(-1px);
 }
 
 .project-card h3 {
