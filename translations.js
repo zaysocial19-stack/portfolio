@@ -78,6 +78,19 @@ const translations = {
     // Projects
     "projects.heading_num": "05.",
     "projects.heading_title": "Projects",
+    "projects.featured_badge": "Featured Project",
+    "projects.private_repo_text": "Private Repo",
+    "projects.salon_title": "Salon Management System (Offline-First POS & ERP)",
+    "projects.salon_summary": "Offline-first desktop web application built for a real beauty salon in Myanmar, designed for reliable daily shop operations without internet dependency.",
+    "projects.salon_h1": "POS billing, 80mm thermal receipt printing, and inventory tracking",
+    "projects.salon_h2": "Role-based access control (RBAC), immutable audit logs, and cash/wallet reconciliation",
+    "projects.salon_h3": "AES-256-GCM encrypted local backups and EN/MM bilingual interface",
+    "projects.live_demo": "Live Demo",
+    "projects.in_progress_badge": "In Development",
+    "projects.p2_title": "Next Project — In Progress",
+    "projects.p2_desc": "Currently designing and building my next full-stack project with Python, FastAPI, and PostgreSQL. Source code and a live demo will be published here once ready.",
+    "projects.more_note": "More projects are currently in development.",
+    "projects.more_github": "View ongoing work on GitHub",
     "projects.comming_soon": "Project coming soon.",
 
     // Contact
@@ -203,6 +216,19 @@ const translations = {
     // Projects
     "projects.heading_num": "05.",
     "projects.heading_title": "開発実績・ポートフォリオ",
+    "projects.featured_badge": "代表プロジェクト",
+    "projects.private_repo_text": "非公開リポジトリ",
+    "projects.salon_title": "美容サロン管理システム（オフライン対応 POS & ERP）",
+    "projects.salon_summary": "ミャンマーの実在する美容サロン向けに開発した、インターネット接続に依存せず安定稼働するオフライン対応の店舗管理・POSシステム。",
+    "projects.salon_h1": "POS会計、80mmサーマルレシート印刷、および在庫管理機能",
+    "projects.salon_h2": "ロールベース権限管理（RBAC）、改ざん防止監査ログ、現金・モバイル決済の締め処理",
+    "projects.salon_h3": "AES-256-GCM暗号化ローカルバックアップと英語・ミャンマー語の2言語対応",
+    "projects.live_demo": "ライブデモを見る",
+    "projects.in_progress_badge": "開発中",
+    "projects.p2_title": "次回プロジェクト（開発中）",
+    "projects.p2_desc": "Python、FastAPI、PostgreSQLを用いた次のWebアプリケーションを設計・開発中です。完成次第、ソースコードとデモをこちらに公開予定です。",
+    "projects.more_note": "その他のプロジェクトも現在開発中です。",
+    "projects.more_github": "GitHubで開発中のリポジトリを見る",
     "projects.comming_soon": "現在制作中です。近日公開予定。",
 
     // Contact
