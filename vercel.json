@@ -7,6 +7,14 @@
     {
       "source": "/salon-project",
       "destination": "https://salon-management-system-taupe-eight.vercel.app/"
+    },
+    {
+      "source": "/salon-lite",
+      "destination": "https://salon-management-system-lite.vercel.app/"
+    },
+    {
+      "source": "/salon-lite/:path*",
+      "destination": "https://salon-management-system-lite.vercel.app/salon-lite/:path*"
     }
   ]
 }
